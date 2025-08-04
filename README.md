@@ -69,7 +69,8 @@ usps-shipping-label-generator/
 - **Next steps:**  
   - Add unit/integration tests (Jest, React Testing Library).
   - Integrate Storybook to showcase and test UI components and their behavior
-  - Improve accessibility (a11y) and keyboard navigation. 
+  - Improve accessibility (a11y) and keyboard navigation.
+  - Implement address autocomplete using Google Places or OpenStreetMap APIs.
 
 ## Test environment
 
